@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs><linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9a45c"/><stop offset=".45" stop-color="#b87a3a"/><stop offset="1" stop-color="#8a5526"/></linearGradient>
+<path id="pc" d="M21.8 171.8 A215 215 0 0 1 378.2 171.8" fill="none"/></defs>
+<rect x="8" y="8" width="384" height="244" rx="18" fill="url(#cu)" stroke="#5e3716" stroke-width="3"/>
+<rect x="22" y="22" width="356" height="216" rx="10" fill="none" stroke="#5e3716" stroke-width="1.5" opacity=".7"/>
+<g fill="#6b3f1a"><circle cx="36" cy="36" r="5"/><circle cx="34.5" cy="34.5" r="2" fill="#e8b878"/><circle cx="364" cy="36" r="5"/><circle cx="362.5" cy="34.5" r="2" fill="#e8b878"/><circle cx="36" cy="224" r="5"/><circle cx="34.5" cy="222.5" r="2" fill="#e8b878"/><circle cx="364" cy="224" r="5"/><circle cx="362.5" cy="222.5" r="2" fill="#e8b878"/></g>
+<text font-family="Gar" font-weight="500" font-size="24" letter-spacing="8" fill="#4a2a10"><textPath href="#pc" startOffset="50%" text-anchor="middle">MOBILIS IN MOBILI</textPath></text>
+<text x="200" y="204" text-anchor="middle" font-family="Gar" font-weight="500" font-size="72" fill="#4a2a10">N</text></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<defs><path id="pb" d="M58.5 192.7 A101 101 0 1 1 241.5 192.7" fill="none"/></defs>
+<g fill="none" stroke="#1f3550"><circle cx="150" cy="150" r="142" stroke-width="3"/><circle cx="150" cy="150" r="134" stroke-width="1"/><circle cx="150" cy="150" r="88" stroke-width="1.5"/></g>
+<text font-family="Gar" font-weight="500" font-size="23" letter-spacing="7" fill="#1f3550"><textPath href="#pb" startOffset="50%" text-anchor="middle">MOBILIS · IN · MOBILI</textPath></text>
+<g fill="none" stroke="#1f3550" stroke-width="2" stroke-linecap="round"><path d="M111 258 q9.75 -7 19.5 0 t19.5 0 t19.5 0 t19.5 0"/><path d="M121 270 q7.25 -5 14.5 0 t14.5 0 t14.5 0 t14.5 0"/></g>
+<text x="150" y="182" text-anchor="middle" font-family="Gar" font-weight="500" font-size="96" fill="#1f3550">N</text></svg>
