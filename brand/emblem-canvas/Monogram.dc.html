@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="la">
+<head>
+<meta charset="utf-8">
+<title>Postmark Void emblem, PV monogram</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&amp;family=Playfair+Display:ital,wght@1,600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#666}a:hover{color:#333}
+</style>
+</helmet>
+<div style="width: 600px; height: 600px; box-sizing: border-box; background: #efe5cc; display: flex; align-items: center; justify-content: center">
+<svg role="img" aria-label="Postmark Void emblem: Missum in inane, Obliteratum ex nihilo, around an italic PV monogram" viewBox="0 0 300 300" width="520" height="520">
+<defs><path id="at" d="M55.1 184.5 A101 101 0 1 1 244.9 184.5" fill="none"></path><path id="ab" d="M35.1 180.8 A119 119 0 0 0 264.9 180.8" fill="none"></path></defs>
+<g fill="none" stroke="{{ink}}"><circle cx="150" cy="150" r="142" stroke-width="3"></circle><circle cx="150" cy="150" r="134" stroke-width="1"></circle><circle cx="150" cy="150" r="88" stroke-width="1.5"></circle></g>
+<text font-family="EB Garamond, serif" font-weight="500" font-size="21" letter-spacing="6" fill="{{ink}}"><textPath href="#at" startOffset="50%" text-anchor="middle">MISSUM · IN · INANE</textPath></text>
+<text font-family="EB Garamond, serif" font-weight="500" font-size="14.5" letter-spacing="3.7" fill="{{ink}}"><textPath href="#ab" startOffset="50%" text-anchor="middle">OBLITERATUM · EX · NIHILO</textPath></text>
+<g fill="{{ink}}"><path d="M28 168 l4 -4 l4 4 l-4 4z"></path><path d="M264 168 l4 -4 l4 4 l-4 4z"></path></g>
+<text x="126" y="180" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="600" font-size="78" fill="{{ink}}">P</text>
+<text x="176" y="180" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="600" font-size="78" fill="{{ink}}">V</text>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"ink":{"editor":"color","default":"#1f2a44","options":["#1f2a44","#141413","#7a2333"]},"$preview":{"width":600,"height":600}}'>
+class Component extends DCLogic {
+renderVals() {
+return { ink: this.props.ink ?? '#1f2a44' };
+}
+}
+</script>
+</body>
+</html>
