@@ -6,7 +6,7 @@ Each set is eight real, mailable 4 × 6 in postcards. The fronts show the place;
 
 **The postcard sets, their art and the scripts in this repository are dedicated to the public domain under [CC0 1.0](LICENSE).** Print them, change them, sell them: no permission or credit needed.
 
-**The exception is the brand.** The name Postmark Void, its emblem and its mottos, everything in [`brand/`](brand), are not covered by CC0 and stay all rights reserved; see [`brand/LICENSE.md`](brand/LICENSE.md). Please don't sell cards under the Postmark Void name or emblem.
+**The exception is the brand.** The name Postmark Void, its emblem and its mottos, everything in [`brand/`](brand), and the website in [`site/`](site), are not covered by CC0 and stay all rights reserved; see [`brand/LICENSE.md`](brand/LICENSE.md). Please don't sell cards under the Postmark Void name or emblem.
 
 ## Sets
 
@@ -50,7 +50,7 @@ The scripts are in [`src/`](src). They were written for one machine and contain 
 - [`assets/verne/`](assets/verne): the *Nautilus* emblem ("Mobilis in mobili"): the italic roundel used on the cards as `nautilus-roundel-italic.svg` (fonts embedded, so it renders correctly anywhere) and a 1200 px transparent `nautilus-roundel-italic.png`, plus the other draft versions (`logo-*.svg`); the two route maps from the 1871 illustrated Hetzel edition (Gutenberg #54873) and the cropped, tinted versions used on the backs; and a monkey-wrench engraving from a 19th-century machinist's manual, used for Ned Land's *clef anglaise*.
 - Source texts consulted: Project Gutenberg #5097 (French), #54873 (French, illustrated), #164 and #2488 (English translations; the Lincoln cards' QR codes link to #2488), and #2360 (*The Riddle of the Sands*, with its maps).
 
-Apart from [`brand/`](brand), everything included in this repository is either our own work, dedicated under CC0, or already in the public domain.
+Apart from [`brand/`](brand) and [`site/`](site), everything included in this repository is either our own work, dedicated under CC0, or already in the public domain.
 
 ---
 
