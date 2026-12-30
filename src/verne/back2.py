@@ -73,7 +73,7 @@ td.hw{{font-family:'Hand';font-size:15px;color:rgba(60,44,30,.30);white-space:no
    <p><b>§ 215.</b> <i>Open breech!</i> — The second captain turns back the breech-screw by its lever one turn and a half, and lifts out the vent-piece, which is laid upon its rest.</p>
    <p><b>§ 216.</b> <i>Load!</i> — The shell is entered by hand and pressed home with the rammer; the cartridge follows it.</p>
    <p><b>§ 217.</b> <i>Close breech!</i> — The vent-piece is dropped into its slot, and the breech-screw is turned home sharply by the lever.</p>
-   <p><b>§ 218.</b> <i>Point!</i> — The captain gives the elevation by the hand-wheel, and trains by the cranks, reading both from the scales.</p>
+   <p><b>§ 218.</b> <i>Point!</i> — The captain gives the elevation by the hand-wheel, and trains the gun round on its pedestal, reading the elevation from the scale.</p>
    <p><b>§ 219.</b> <i>Fire!</i> — At the roll of the ship the captain fires, and the crew stand clear of the recoil.</p>
    <p><b>§ 220.</b> <i>Secure!</i> — The gun is brought to its housing position, the vent-piece removed and stowed, the breech covered, and the lashings passed and hove taut.</p>
   </div>

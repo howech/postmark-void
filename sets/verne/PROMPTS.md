@@ -1,6 +1,6 @@
 # Twenty Thousand Leagues: image prompts
 
-The fronts were generated with ChatGPT's image tool from these prompts, then trimmed, scaled to 1836 × 1236 px and lettered with `src/verne/front*.py`. The painted-looking results (cards 5, 7 and 8) were softened toward a photographic look in post-processing (median filter, slight blur, muted colour, warm tint, film grain).
+The fronts were generated with ChatGPT's image tool from these prompts, then trimmed, scaled to 1836 × 1236 px and lettered with `src/verne/front*.py`. The fish ChatGPT drew outside the saloon window and the helm porthole had a tail at each end, so they were painted out. The painted-looking results (cards 5, 7 and 8) were softened toward a photographic look in post-processing (median filter, slight blur, muted colour, warm tint, film grain).
 
 Details come from Verne's text (French edition, Project Gutenberg #5097) wherever he gives them. Where he is silent, they follow 1860s naval practice.
 
@@ -27,13 +27,13 @@ A cramped guest cabin on the berth deck of the U.S. Navy steam frigate Abraham L
 
 ## 2. U.S.S. Abraham Lincoln: the forecastle gun
 
-The forecastle deck on a grey, blustery afternoon in the South Pacific during a long, uneventful stretch. Photographed from behind and to one side of the gun, looking forward.
+The forecastle deck on a grey, blustery afternoon in the South Pacific during a long, uneventful stretch, photographed like a historical ship exhibit. Modelled on the original 1871 engraving "Un vieux canonnier à barbe grise."
 
-- An Armstrong-pattern breech-loading rifled gun, scaled up as a bow chaser: long barrel of stepped wrought-iron coils, heavy vent-piece and hollow breech screw with spoked handle, on an iron slide carriage with an elevating handwheel and screw, geared traversing cranks on a curved toothed rack in the deck, brass sighting scales.
-- Canvas cover folded back, rammer and sponge alongside; carriage lashed to deck ringbolts.
-- Bulwarks topped with empty hammock nettings; whaling gear laid along them (harpoons, whale line, blunderbusses).
-- Damp scrubbed planks, capstan with bar sockets, anchor chains, an anchor at the cathead, a ship's bell in a small belfry against the bulwark.
-- Bowsprit and jib-boom lifting on a long grey-green swell with whitecaps, overcast sky, horizon slightly tilted.
+- A modest 1860s breech-loading deck gun: a dark iron barrel about six feet long on a single iron pedestal mount at chest height, turning on that post, with one vertical elevating screw and small handwheel under the breech.
+- Canvas cover folded back, a rammer and a bucket nearby, a small rack of about a dozen slim conical shells (about 3 in across, 9 in tall).
+- Bulwarks topped with empty hammock nettings; harpoons and whale line laid along them.
+- Damp scrubbed planks, a capstan with bar sockets, anchor chains, an anchor at the cathead, a ship's bell in a belfry against the bulwark.
+- The bowsprit runs straight forward from the centre of the bow at a shallow angle, bare of sail, over a long grey-green swell with whitecaps under an overcast sky.
 
 ## 3. U.S.S. Abraham Lincoln: the engine room
 
