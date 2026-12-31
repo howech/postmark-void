@@ -1,6 +1,6 @@
 # Printing: Greetings from the Mythos (H. P. Lovecraft)
 
-Ordered December 2026.
+Ordered December 2026: 25 of each card (25 sets).
 
 ## VistaPrint settings
 
