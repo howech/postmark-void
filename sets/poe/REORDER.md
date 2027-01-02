@@ -1,6 +1,6 @@
 # Printing: Tales of Edgar Allan Poe
 
-Added to the VistaPrint cart 2 January 2027: 25 of each card (25 sets), plus 25 of the bonus card (Tekeli-li). Check out on VistaPrint to place the order.
+Added to the VistaPrint cart 2 January 2027: 25 of each of the ten cards (25 sets). The bonus card (Tekeli-li) is held back for now; its design exists but should not be ordered yet.
 
 ## VistaPrint settings
 
